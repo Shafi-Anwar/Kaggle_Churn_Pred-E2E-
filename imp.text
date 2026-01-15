@@ -1,0 +1,14 @@
+tenure: Months
+Monthlycharges and total charges:price,
+
+
+Models used
+
+Logistic Regression
+RandomForest
+RandomForest(WITH thresholding)
+RandomForest(with hyperparameter tuning)
+RandomForest(rf_final)
+CatBoostClassifier
+CatBoostClassifier(with thresholding and hyperparameter tuning)
+

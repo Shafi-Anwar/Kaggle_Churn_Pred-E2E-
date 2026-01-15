@@ -1,0 +1,36 @@
+Problem Definition – Clearly define the business problem and target variable.
+
+Data Collection – Gather relevant data from available sources.
+
+Data Understanding (EDA) – Explore data to understand patterns, quality, and issues.
+
+Data Cleaning – Handle missing values, duplicates, outliers, and incorrect data types.
+
+Feature Engineering – Create or transform features to improve model learning.
+
+Feature Selection – Keep only the most important and relevant features.
+
+Train–Test Split – Split data to evaluate model on unseen samples.
+
+Handle Imbalance – Fix class imbalance using SMOTE, class weights, or sampling methods.
+
+Model Selection – Choose appropriate algorithms for the problem type.
+
+Model Training – Train the model using training data.
+
+Model Evaluation – Measure performance using suitable metrics.
+
+Hyperparameter Tuning – Optimize model parameters for better performance.
+
+Final Model Selection – Select the best-performing and reliable model.
+
+Model Validation – Ensure model generalizes well using cross-validation.
+
+Feature Importance – Analyze which features contribute most to predictions.
+
+Error Analysis – Analyze incorrect predictions to understand model weaknesses.
+
+(Got to know alot about models and discovered new Model CatBoost!!)
+did all error analysis and made model the best it can be
+Model Deployment – Deploy the model as an API or service.
+(Facing errors in api and App)
