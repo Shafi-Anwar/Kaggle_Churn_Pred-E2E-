@@ -130,4 +130,3 @@ The goal of this project is to **predict whether a customer will churn** based o
 ---
 
 ✨ *This project demonstrates a complete real-world ML workflow from raw data to deployment with multiple modeling strategies and optimization techniques.*
-# Kaggle_Churn_Pred-E2E-
